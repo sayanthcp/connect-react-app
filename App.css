@@ -1,0 +1,3 @@
+[data-side][data-state="delayed-open"]::before {
+  display: none !important;
+}
